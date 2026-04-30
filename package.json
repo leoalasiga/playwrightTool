@@ -1,7 +1,7 @@
 {
   "name": "playwright-tool",
   "version": "0.1.0",
-  "private": true,
+  "license": "MIT",
   "type": "module",
   "bin": {
     "playwright-tool": "./dist/cli.js"
